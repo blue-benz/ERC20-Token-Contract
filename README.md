@@ -1,0 +1,28 @@
+# ERC20-Token-Contract
+
+Erc20 Token Contract - A standard ERC20 token implementation with burnable, pausable, and ownable features.
+
+## Features
+
+- ERC20 standard compliance
+- Burnable tokens
+- Pausable functionality
+- Ownable with mint capability
+- OpenZeppelin security standards
+
+## Installation
+
+\`\`\`bash
+npm install
+\`\`\`
+
+## Usage
+
+\`\`\`bash
+npx hardhat compile
+npx hardhat test
+\`\`\`
+
+## License
+
+MIT
